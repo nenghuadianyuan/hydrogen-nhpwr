@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>济南能华机电设备有限公司 · 电解水制氢电源</title><link>https://hydrogen.nhpwr.com</link>
+<description>专注制氢整流电源、PEM 电解电源、风光耦合制氢与整流变压器成套，覆盖 0.5–50MW，支持宽功率调节。</description><item><title>制氢整流电源选型：先看 U-I 曲线，再看容量</title><link>https://hydrogen.nhpwr.com/news/n-hydrogen-rectifier-selection.html</link>
+<pubDate>2026-12-25</pubDate><description>只按额定点选型是制氢项目最常见的错误。本文给出按全电流范围核对电压与恒流区间的做法。</description></item><item><title>制氢电源低负荷效率：被忽略的制氢成本</title><link>https://hydrogen.nhpwr.com/news/n-wide-load-efficiency.html</link>
+<pubDate>2026-12-19</pubDate><description>风光制氢多数时间不在满载运行，低负荷效率对度电制氢成本的影响，比满载效率更大。</description></item><item><title>PEM 电解槽为什么要求低纹波电源</title><link>https://hydrogen.nhpwr.com/news/n-pem-ripple.html</link>
+<pubDate>2026-12-13</pubDate><description>纹波造成的瞬时过流会加速膜电极衰减，PEM 工况一般要求纹波 ≤1%，且要看测试条件。</description></item><item><title>制氢项目并网：谐波与功率因数怎么过评审</title><link>https://hydrogen.nhpwr.com/news/n-grid-harmonics.html</link>
+<pubDate>2026-12-06</pubDate><description>并网评审关注并网点谐波电压畸变率与功率因数，脉波数、滤波与补偿要在方案阶段一起算。</description></item><item><title>多槽分组投切：低负荷时段怎么开柜</title><link>https://hydrogen.nhpwr.com/news/n-group-switching.html</link>
+<pubDate>2026-11-29</pubDate><description>分组投切不是简单地多开少开，起停顺序、负荷分配与槽体状态都要考虑。</description></item></channel></rss>

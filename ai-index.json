@@ -1,0 +1,184 @@
+{
+ "domain": "https://hydrogen.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "topic": "电解水制氢电源",
+ "updated": "2026-12-27",
+ "pages": [
+  {
+   "url": "https://hydrogen.nhpwr.com/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/product.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/industry.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/tech.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/case.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/news.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/about.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/contact.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/product/hydrogen-rectifier.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/product/pem-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/product/wind-solar-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/product/hydrogen-transformer.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/product/electrolyzer-test-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/industry/alkaline-hydrogen.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/industry/pem-hydrogen.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/industry/green-ammonia.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/industry/wind-solar-offgrid.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/tech/u-i-curve-matching.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/tech/wide-power-regulation.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/tech/harmonics-grid-code.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/case/alkaline-10mw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/case/pem-2mw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/case/wind-solar-20mw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/case/test-bench-3000a.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/news/n-hydrogen-rectifier-selection.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/news/n-wide-load-efficiency.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/news/n-pem-ripple.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/news/n-grid-harmonics.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/news/n-group-switching.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hydrogen.nhpwr.com/en/index.html",
+   "type": "page"
+  }
+ ],
+ "products": [
+  {
+   "name": "电解水制氢整流电源",
+   "url": "https://hydrogen.nhpwr.com/product/hydrogen-rectifier.html",
+   "spec": "0–30000A / 0–1500V",
+   "summary": "碱性电解槽供电，按槽组电流与单槽电压配置，支持 20%–100% 宽功率调节与多槽分组投切。"
+  },
+  {
+   "name": "PEM 电解槽电源",
+   "url": "https://hydrogen.nhpwr.com/product/pem-power.html",
+   "spec": "0–10000A / 0–800V",
+   "summary": "PEM 电解槽电流密度高、响应快，要求电源具备毫秒级调节与低纹波输出。"
+  },
+  {
+   "name": "风光耦合制氢电源",
+   "url": "https://hydrogen.nhpwr.com/product/wind-solar-power.html",
+   "spec": "0.5–50MW / 按项目",
+   "summary": "面向离网与并网制氢项目，整流柜按风光的出力特性分组，配合能量管理做功率分配。"
+  },
+  {
+   "name": "制氢整流变压器与成套",
+   "url": "https://hydrogen.nhpwr.com/product/hydrogen-transformer.html",
+   "spec": "1–50MVA / 35kV 及以下",
+   "summary": "整流变压器与整流柜一体化设计，减少现场接线与占地，谐波与温升一并核算。"
+  },
+  {
+   "name": "电解槽测试电源",
+   "url": "https://hydrogen.nhpwr.com/product/electrolyzer-test-power.html",
+   "spec": "0–5000A / 0–300V",
+   "summary": "用于电解槽性能测试与老化试验，支持恒流、恒压、恒功率与程控曲线，可回馈电网。"
+  }
+ ],
+ "industries": [
+  {
+   "name": "碱性电解水制氢",
+   "url": "https://hydrogen.nhpwr.com/industry/alkaline-hydrogen.html"
+  },
+  {
+   "name": "PEM 电解与现场制氢",
+   "url": "https://hydrogen.nhpwr.com/industry/pem-hydrogen.html"
+  },
+  {
+   "name": "绿氨与绿醇合成",
+   "url": "https://hydrogen.nhpwr.com/industry/green-ammonia.html"
+  },
+  {
+   "name": "风光耦合与离网制氢",
+   "url": "https://hydrogen.nhpwr.com/industry/wind-solar-offgrid.html"
+  }
+ ],
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "济南市高新区联合财富广场 1 号楼 1506"
+ }
+}

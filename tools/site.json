@@ -1,0 +1,159 @@
+{
+ "brand": "电解水制氢电源",
+ "name": "济南能华机电设备有限公司",
+ "domain": "https://hydrogen.nhpwr.com",
+ "tel": "0531-68684888",
+ "mobile": "18766446695",
+ "email": "18766446695@163.com",
+ "hero_img": "p9.png",
+ "industries": [
+  {
+   "name": "碱性电解水制氢",
+   "brief": "千标方级碱性槽供电，宽功率调节、多槽分组投切，恒流精度决定产氢量核算。",
+   "intro": [
+    "碱性电解是当前主流制氢路线，槽组容量大、运行连续，供电的核心是恒流精度与低负荷运行能力。",
+    "多槽并联时，分组投切策略直接影响系统电耗。"
+   ],
+   "solutions": [
+    "20%–100% 宽调节 + 分组投切",
+    "各槽独立闭环 + 母排对称",
+    "恒流精度 ≤±0.5%",
+    "12/24 脉波配置"
+   ],
+   "img": "p9.png",
+   "table": [
+    [
+     "单槽电流",
+     "6000–20000A"
+    ],
+    [
+     "槽电压",
+     "1.6–2.2V/槽"
+    ],
+    [
+     "调节范围",
+     "20%–100%"
+    ],
+    [
+     "冷却",
+     "水冷"
+    ]
+   ]
+  },
+  {
+   "name": "PEM 电解与现场制氢",
+   "brief": "PEM 槽电流密度高、响应快，电源需低纹波与毫秒级跟随，适配加氢站前端制氢。",
+   "intro": [
+    "PEM 电解适合小型化与快速启停场景，如加氢站前端制氢、调峰制氢。",
+    "供电侧的关键是低纹波与快速响应，避免膜电极受损。"
+   ],
+   "solutions": [
+    "纹波 ≤1%",
+    "启停逻辑按槽体厂家要求",
+    "水冷紧凑机型",
+    "标准协议对接站控"
+   ],
+   "img": "p20.png",
+   "table": [
+    [
+     "电流密度",
+     "1–3A/cm²"
+    ],
+    [
+     "纹波",
+     "≤1%"
+    ],
+    [
+     "响应",
+     "≤100ms"
+    ],
+    [
+     "调节",
+     "10%–100%"
+    ]
+   ]
+  },
+  {
+   "name": "绿氨与绿醇合成",
+   "brief": "合成氨与甲醇装置的上游氢源供电，MW 级多柜并联，功率分配与谐波一并设计。",
+   "intro": [
+    "绿氨绿醇项目的制氢规模通常到百 MW 级，整流系统按槽组分区，与合成工段的负荷联动。",
+    "这类项目的供电方案重点是可靠性、谐波与占地。"
+   ],
+   "solutions": [
+    "模块化多柜并联",
+    "12/24 脉波或加滤波",
+    "能量管理层联动",
+    "单柜故障降载运行"
+   ],
+   "img": "p18.png",
+   "table": [
+    [
+     "项目规模",
+     "20–200MW"
+    ],
+    [
+     "单柜",
+     "1–5MW"
+    ],
+    [
+     "并网",
+     "35kV"
+    ],
+    [
+     "脉波",
+     "12/24"
+    ]
+   ]
+  },
+  {
+   "name": "风光耦合与离网制氢",
+   "brief": "风光出力波动下保持制氢连续，分组投切与能量管理决定系统电耗与设备寿命。",
+   "intro": [
+    "离网制氢没有电网支撑，功率平衡完全靠整流系统的调节能力与储能配合。",
+    "分组投切让电源始终运行在高效区间，是这类项目的通用做法。"
+   ],
+   "solutions": [
+    "15%–100% 宽调节",
+    "分组投切减少启停",
+    "配合储能做功率平滑",
+    "能量管理柜统一调度"
+   ],
+   "img": "p17.png",
+   "table": [
+    [
+     "调节下限",
+     "15%"
+    ],
+    [
+     "投切分组",
+     "≥3 组"
+    ],
+    [
+     "储能配合",
+     "可选"
+    ],
+    [
+     "冷却",
+     "水冷"
+    ]
+   ]
+  }
+ ],
+ "tech": [
+  {
+   "slug": "u-i-curve-matching",
+   "title": "制氢电源与电解槽 U-I 曲线怎么匹配"
+  },
+  {
+   "slug": "wide-power-regulation",
+   "title": "宽功率波动下，整流方案怎么选"
+  },
+  {
+   "slug": "harmonics-grid-code",
+   "title": "制氢电源的谐波与并网要求"
+  }
+ ],
+ "top": "<body>\n<div class=\"topbar\"><div class=\"wrap\">\n  <div class=\"tb-l\"><span><i class=\"dot\"></i>制氢电源 · 电解槽供电 · 整流变压器 · 济南</span><span>容量 0.5–50MW，电压 0–1500V</span></div>\n  <div class=\"tb-r\"><a href=\"tel:0531-68684888\">0531-68684888</a><a href=\"mailto:18766446695@163.com\">18766446695@163.com</a><a class=\"lang\" href=\"../en/index.html\">EN</a></div>\n</div></div>\n<header class=\"header\"><div class=\"wrap\"><a class=\"logo\" href=\"../index.html\" aria-label=\"济南能华机电设备有限公司 首页\">\n  <svg class=\"logo-mark\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"1\" y=\"1\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#1E7F4F\"/>\n  <path d=\"M12 34V14h5.6l8.4 12.6V14H32v20h-5.6L18 21.4V34z\" fill=\"#fff\"/><rect x=\"12\" y=\"37\" width=\"24\" height=\"2.6\" fill=\"#19985C\"/></svg>\n  <span class=\"logo-txt\"><strong>能华机电</strong><span>HYDROGEN POWER</span></span></a>\n  <nav class=\"nav\" id=\"nav\"><a href=\"../index.html\">首页</a><a href=\"../product.html\">产品中心</a><a href=\"../industry.html\">应用场景</a><a href=\"../tech.html\">技术方案</a><a href=\"../case.html\">项目配置</a><a href=\"../news.html\" class=\"on\">新闻资讯</a><a href=\"../about.html\">关于我们</a><a href=\"../contact.html\">联系我们</a></nav>\n  <div class=\"hd-cta\"><div class=\"hd-tel\">0531-68684888<small>工作日 8:30–17:30</small></div>\n  <a class=\"btn\" href=\"../contact.html\">获取制氢供电方案</a>\n  <button class=\"burger\" id=\"burger\" aria-label=\"打开菜单\"><i></i><i></i><i></i></button></div>\n</div></header>\n",
+ "foot": "</main>\n<footer class=\"footer\"><div class=\"wrap\"><div class=\"ft-top\">\n  <div class=\"ft-brand\"><a class=\"logo\" href=\"../index.html\" aria-label=\"济南能华机电设备有限公司 首页\">\n  <svg class=\"logo-mark\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"1\" y=\"1\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#2E74D8\"/>\n  <path d=\"M12 34V14h5.6l8.4 12.6V14H32v20h-5.6L18 21.4V34z\" fill=\"#fff\"/><rect x=\"12\" y=\"37\" width=\"24\" height=\"2.6\" fill=\"#19985C\"/></svg>\n  <span class=\"logo-txt\"><strong>能华机电</strong><span>HYDROGEN POWER</span></span></a><p>专注制氢整流电源、PEM 电解电源、风光耦合制氢与整流变压器成套，覆盖 0.5–50MW，支持宽功率调节。</p><p>地址：济南市高新区联合财富广场 1 号楼 1506</p></div>\n  <div><h4>产品中心</h4><ul><li><a href=\"../product/hydrogen-rectifier.html\">电解水制氢整流电源</a></li><li><a href=\"../product/pem-power.html\">PEM 电解槽电源</a></li><li><a href=\"../product/wind-solar-power.html\">风光耦合制氢电源</a></li><li><a href=\"../product/hydrogen-transformer.html\">制氢整流变压器与成套</a></li><li><a href=\"../product/electrolyzer-test-power.html\">电解槽测试电源</a></li></ul></div>\n  <div><h4>快速导航</h4><ul>\n    <li><a href=\"../industry.html\">应用行业</a></li><li><a href=\"../tech.html\">技术方案</a></li>\n    <li><a href=\"../case.html\">典型配置</a></li><li><a href=\"../news.html\">新闻资讯</a></li>\n    <li><a href=\"../about.html\">关于我们</a></li></ul>\n    <h4 style=\"margin-top:22px\">联系方式</h4><ul><li>电话：0531-68684888</li><li>手机/微信：18766446695</li></ul></div>\n  <div><h4>微信咨询</h4><div class=\"ft-qr\"><div><img src=\"../assets/img/qr-wechat.jpg\" alt=\"客服微信二维码\"><small>微信 / WhatsApp<br>+8618766446695</small></div></div>\n  <div class=\"idx-links\"><a href=\"../sitemap.xml\">sitemap</a><a href=\"../robots.txt\">robots</a><a href=\"../llms.txt\">llms.txt</a><a href=\"../ai-index.json\">AI 索引</a><a href=\"../rss.xml\">RSS</a></div></div>\n</div><div class=\"wrap\"><div class=\"ft-bot\"><span>© 2026 济南能华机电设备有限公司　保留所有权利</span><span>济南市高新区联合财富广场 1 号楼 1506　<a href=\"../contact.html\">联系我们</a></span></div></div></div></footer>\n<div class=\"service\" id=\"service\">\n  <a class=\"sbtn acc\" href=\"../contact.html\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 5h16v11H9l-5 4z\"/></svg>询价</a>\n  <a class=\"sbtn\" href=\"tel:0531-68684888\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2z\"/></svg>电话</a>\n  <button class=\"sbtn\" id=\"wxbtn\"><svg viewBox=\"0 0 24 24\"><path d=\"M9 4C5 4 2 6.7 2 10c0 2 1.2 3.7 3 4.8L4.5 17 7 15.6c.6.2 1.3.3 2 .3 3.9 0 7-2.6 7-5.9S12.9 4 9 4z\"/></svg>微信</button>\n  <a class=\"sbtn\" href=\"https://wa.me/8618766446695\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3z\"/></svg>WA</a>\n  <div class=\"pop\" id=\"wxpop\"><b>微信 · 18766446695</b><img src=\"../assets/img/qr-wechat.jpg\" alt=\"客服微信二维码\"><p>扫码添加，发送工况即可获取选型建议</p></div>\n</div><button class=\"to-top\" id=\"totop\" aria-label=\"回到顶部\">↑</button>\n<script>(function(){var b=document.getElementById('burger'),n=document.getElementById('nav');if(b)b.addEventListener('click',function(){n.classList.toggle('open')});var w=document.getElementById('wxbtn'),p=document.getElementById('wxpop');if(w)w.addEventListener('click',function(e){e.preventDefault();p.classList.toggle('show')});document.addEventListener('click',function(e){if(p&&p.classList.contains('show')&&!p.contains(e.target)&&!w.contains(e.target))p.classList.remove('show')});var t=document.getElementById('totop');if(t)t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>\n"
+}

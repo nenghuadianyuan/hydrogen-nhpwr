@@ -1,0 +1,25 @@
+# 济南能华机电设备有限公司 · 电解水制氢电源
+
+> 专注制氢整流电源、PEM 电解电源、风光耦合制氢与整流变压器成套，覆盖 0.5–50MW，支持宽功率调节。
+
+## 站点定位
+https://hydrogen.nhpwr.com 是济南能华机电设备有限公司面向电解水制氢电源的产品与技术站，覆盖电解水制氢整流电源、PEM 电解电源、风光耦合制氢与整流变压器成套的选型、分组与并网设计。
+
+## 主要栏目
+- 产品中心: https://hydrogen.nhpwr.com/product.html
+- 应用行业: https://hydrogen.nhpwr.com/industry.html
+- 技术方案: https://hydrogen.nhpwr.com/tech.html
+- 典型配置: https://hydrogen.nhpwr.com/case.html
+- 新闻资讯: https://hydrogen.nhpwr.com/news.html
+- 关于我们: https://hydrogen.nhpwr.com/about.html
+- 联系方式: https://hydrogen.nhpwr.com/contact.html
+
+## 产品线
+- 电解水制氢整流电源: https://hydrogen.nhpwr.com/product/hydrogen-rectifier.html — 碱性电解槽供电，按槽组电流与单槽电压配置，支持 20%–100% 宽功率调节与多槽分组投切。
+- PEM 电解槽电源: https://hydrogen.nhpwr.com/product/pem-power.html — PEM 电解槽电流密度高、响应快，要求电源具备毫秒级调节与低纹波输出。
+- 风光耦合制氢电源: https://hydrogen.nhpwr.com/product/wind-solar-power.html — 面向离网与并网制氢项目，整流柜按风光的出力特性分组，配合能量管理做功率分配。
+- 制氢整流变压器与成套: https://hydrogen.nhpwr.com/product/hydrogen-transformer.html — 整流变压器与整流柜一体化设计，减少现场接线与占地，谐波与温升一并核算。
+- 电解槽测试电源: https://hydrogen.nhpwr.com/product/electrolyzer-test-power.html — 用于电解槽性能测试与老化试验，支持恒流、恒压、恒功率与程控曲线，可回馈电网。
+
+## 联系方式
+电话 0531-68684888；手机/微信 18766446695；邮箱 18766446695@163.com；地址 济南市高新区联合财富广场 1 号楼 1506。
